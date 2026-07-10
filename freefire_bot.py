@@ -15,7 +15,7 @@ from telegram.ext import (
 
 # ======================== التهيئة ========================
 
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8058202335:AAHBi6un3WuwGjEbjIu9og95yHuiWP-bqZk")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8058202335:AAGlSTVsULPcg7YHusGqoy2z13xIfQQG314")
 API_KEY = os.environ.get("API_KEY", "ffc_mrdzut2q_fg4i3ck0enwfhvtn27pvot")
 API_BASE = "https://developers.freefirecommunity.com/api/v1"
 
